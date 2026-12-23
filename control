@@ -1,0 +1,9 @@
+Package: local.carclock
+Name: CarClock
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: O gio, ngay, pin de len man hinh CarPlay
+Maintainer: me
+Author: me
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
